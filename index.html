@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR Manutenção Residencial LTDA</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        .hidden-section {
+            display: none;
+        }
+        .hidden-section.active {
+            display: block;
+        }
+        
+        .gradient-header {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100% );
+        }
+        
+        .gradient-hero {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+        
+        .btn-gradient {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        }
+        
+        .btn-gradient:hover {
+            background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+        }
+        
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(245, 158, 11, 0.3);
+        }
+        
+        .accent-text {
+            color: #d97706;
+        }
+        
+        .footer-gradient {
+            background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 16px;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        
+        .info-box {
+            background: #fef3c7;
+            border-left: 4px solid #d97706;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .info-box p {
+            color: #92400e;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="gradient-header text-white p-6 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">DR Manutenção Residencial LTDA</h1>
+            <nav>
+                <ul class="flex space-x-6 text-sm md:text-base flex-wrap">
+                    <li><a href="#" onclick="showSection('home')" class="hover:text-yellow-200 cursor-pointer transition duration-300">Início</a></li>
+                    <li><a href="#" onclick="showSection('servicos')" class="hover:text-yellow-200 cursor-pointer transition duration-300">Serviços</a></li>
+                    <li><a href="#" onclick="showSection('empresa')" class="hover:text-yellow-200 cursor-pointer transition duration-300">Empresa</a></li>
+                    <li><a href="#" onclick="showSection('contato')" class="hover:text-yellow-200 cursor-pointer transition duration-300">Contato</a></li>
+                    <li><a href="#" onclick="showSection('terms')" class="hover:text-yellow-200 cursor-pointer transition duration-300">Termos</a></li>
+                    <li><a href="#" onclick="showSection('privacy')" class="hover:text-yellow-200 cursor-pointer transition duration-300">Privacidade</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HOME SECTION -->
+    <div id="home-section" class="hidden-section active">
+        <!-- Hero Section -->
+        <section class="gradient-hero text-white py-32 text-center">
+            <div class="container mx-auto px-4">
+                <h2 class="text-5xl font-bold mb-6">Manutenção Residencial de Qualidade</h2>
+                <p class="text-2xl mb-10 font-light">Soluções profissionais para sua casa</p>
+                <a href="#" onclick="showSection('servicos')" class="btn-gradient text-white font-bold py-4 px-10 rounded-full hover:shadow-xl transition duration-300 cursor-pointer inline-block">Conheça Nossos Serviços</a>
+            </div>
+        </section>
+
+        <!-- Info Box -->
+        <section class="bg-white py-8 px-4">
+            <div class="container mx-auto max-w-4xl">
+                <div class="info-box">
+                    <p class="font-bold text-lg mb-3">✓ QUEM SOMOS</p>
+                    <p><strong>DR Manutenção Residencial LTDA</strong> é uma empresa especializada em serviços de manutenção residencial com mais de 10 anos de experiência no mercado.</p>
+                    <p class="mt-2">Oferecemos soluções completas em reparos, instalações e manutenção de sua residência com profissionais qualificados e atendimento de excelência.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="bg-white py-20 px-4">
+            <div class="container mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-16">Por que Escolher a DR Manutenção?</h2>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="feature-icon">🔧</div>
+                        <h3 class="text-xl font-bold mb-3">Profissionais</h3>
+                        <p class="text-gray-600">Equipe qualificada e experiente</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="feature-icon">⚡</div>
+                        <h3 class="text-xl font-bold mb-3">Rápido</h3>
+                        <p class="text-gray-600">Atendimento ágil e eficiente</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="feature-icon">✅</div>
+                        <h3 class="text-xl font-bold mb-3">Qualidade</h3>
+                        <p class="text-gray-600">Trabalho bem feito garantido</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="feature-icon">💰</div>
+                        <h3 class="text-xl font-bold mb-3">Preço Justo</h3>
+                        <p class="text-gray-600">Orçamento transparente</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="gradient-header text-white py-16 px-4">
+            <div class="container mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div>
+                        <h3 class="text-4xl font-bold mb-2">10+</h3>
+                        <p class="text-lg opacity-90">Anos de Experiência</p>
+                    </div>
+                    <div>
+                        <h3 class="text-4xl font-bold mb-2">5000+</h3>
+                        <p class="text-lg opacity-90">Clientes Satisfeitos</p>
+                    </div>
+                    <div>
+                        <h3 class="text-4xl font-bold mb-2">24/7</h3>
+                        <p class="text-lg opacity-90">Atendimento</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- SERVIÇOS SECTION -->
+    <div id="servicos-section" class="hidden-section">
+        <section class="container mx-auto py-20 px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Nossos Serviços</h2>
+            <p class="text-center text-gray-600 mb-16 text-lg">Soluções completas em manutenção residencial</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg border-t-4 border-yellow-500">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-lg mb-6 flex items-center justify-center">
+                        <span class="text-white text-2xl">⚡</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Serviços Elétricos</h3>
+                    <p class="text-gray-600 leading-relaxed">Instalação, manutenção e reparo de sistemas elétricos residenciais. Troca de fiação, disjuntores, tomadas, interruptores e muito mais.</p>
+                </div>
+
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg border-t-4 border-yellow-500">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-lg mb-6 flex items-center justify-center">
+                        <span class="text-white text-2xl">💧</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Serviços Hidráulicos</h3>
+                    <p class="text-gray-600 leading-relaxed">Conserto de vazamentos, instalação de canos, manutenção de sistemas de água quente e fria, limpeza de caixas d'água.</p>
+                </div>
+
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg border-t-4 border-yellow-500">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-lg mb-6 flex items-center justify-center">
+                        <span class="text-white text-2xl">🎨</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Pintura e Acabamento</h3>
+                    <p class="text-gray-600 leading-relaxed">Pintura de interiores e exteriores, preparação de superfícies, aplicação de texturas e acabamentos especiais.</p>
+                </div>
+
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg border-t-4 border-yellow-500">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-lg mb-6 flex items-center justify-center">
+                        <span class="text-white text-2xl">🔨</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Reparos Gerais</h3>
+                    <p class="text-gray-600 leading-relaxed">Conserto de portas, janelas, móveis, azulejos, vidros e diversos outros reparos residenciais.</p>
+                </div>
+
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg border-t-4 border-yellow-500">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-lg mb-6 flex items-center justify-center">
+                        <span class="text-white text-2xl">🏠</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Reformas Residenciais</h3>
+                    <p class="text-gray-600 leading-relaxed">Reformas completas de cozinhas, banheiros, salas e outros ambientes com qualidade e atenção aos detalhes.</p>
+                </div>
+
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg border-t-4 border-yellow-500">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-lg mb-6 flex items-center justify-center">
+                        <span class="text-white text-2xl">🧹</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800">Limpeza e Manutenção</h3>
+                    <p class="text-gray-600 leading-relaxed">Limpeza pós-obra, manutenção preventiva de sistemas e limpeza geral de residências.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- EMPRESA SECTION -->
+    <div id="empresa-section" class="hidden-section">
+        <section class="container mx-auto py-20 px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Sobre Nossa Empresa</h2>
+            
+            <div class="max-w-4xl mx-auto bg-white p-10 rounded-xl shadow-lg">
+                <div class="mb-8">
+                    <h3 class="text-2xl font-bold text-yellow-600 mb-4">Informações da Empresa</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <p class="font-bold text-gray-700">Razão Social:</p>
+                            <p class="text-gray-600">DR MANUTENCAO RESIDENCIAL LTDA</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-700">Situação:</p>
+                            <span class="status-badge">ATIVA</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-700">Localização:</p>
+                            <p class="text-gray-600">Florianópolis, SC</p>
+                        </div>
+                        <div>
+                            <p class="font-bold text-gray-700">Experiência:</p>
+                            <p class="text-gray-600">10+ anos no mercado</p>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-8">
+
+                <div>
+                    <h3 class="text-2xl font-bold text-yellow-600 mb-4">Nossa História</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        A DR Manutenção Residencial LTDA foi fundada há mais de 10 anos com o objetivo de oferecer serviços de qualidade em manutenção residencial. Ao longo dos anos, construímos uma reputação sólida baseada em profissionalismo, qualidade e satisfação dos clientes.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Nossa equipe é composta por profissionais experientes e qualificados que trabalham com dedicação para resolver todos os problemas de manutenção de sua residência. Utilizamos materiais de qualidade e técnicas modernas para garantir o melhor resultado.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Estamos comprometidos em oferecer atendimento de excelência, com transparência nos orçamentos e prazos, sempre buscando superar as expectativas de nossos clientes.
+                    </p>
+                </div>
+
+                <hr class="my-8">
+
+                <div>
+                    <h3 class="text-2xl font-bold text-yellow-600 mb-4">Nossos Valores</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <span class="text-yellow-600 font-bold mr-3">✓</span>
+                            <span class="text-gray-700"><strong>Qualidade:</strong> Excelência em todos os serviços prestados</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-yellow-600 font-bold mr-3">✓</span>
+                            <span class="text-gray-700"><strong>Profissionalismo:</strong> Equipe qualificada e comprometida</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-yellow-600 font-bold mr-3">✓</span>
+                            <span class="text-gray-700"><strong>Confiabilidade:</strong> Transparência e honestidade</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-yellow-600 font-bold mr-3">✓</span>
+                            <span class="text-gray-700"><strong>Agilidade:</strong> Atendimento rápido e eficiente</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- CONTATO SECTION -->
+    <div id="contato-section" class="hidden-section">
+        <section class="gradient-header text-white py-20 px-4">
+            <div class="container mx-auto text-center">
+                <h2 class="text-4xl font-bold mb-10">Entre em Contato</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
+                    <div class="bg-white bg-opacity-10 p-8 rounded-lg backdrop-blur">
+                        <p class="text-sm opacity-80 mb-2">Email</p>
+                        <p class="text-xl font-bold">contato@drmanutencao.com.br</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 p-8 rounded-lg backdrop-blur">
+                        <p class="text-sm opacity-80 mb-2">Telefone</p>
+                        <p class="text-xl font-bold">(48) 3000-0000</p>
+                    </div>
+                    <div class="bg-white bg-opacity-10 p-8 rounded-lg backdrop-blur">
+                        <p class="text-sm opacity-80 mb-2">WhatsApp</p>
+                        <p class="text-xl font-bold">(48) 99999-9999</p>
+                    </div>
+                </div>
+                <p class="text-lg mb-10 opacity-90">Solicite um orçamento gratuito. Responderemos em até 24 horas.</p>
+                <a href="https://wa.me/5548999999999" class="bg-white text-yellow-600 font-bold py-4 px-10 rounded-full hover:shadow-xl transition duration-300 inline-block">Fale Conosco no WhatsApp</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- TERMS OF USE SECTION -->
+    <div id="terms-section" class="hidden-section">
+        <section class="container mx-auto py-16 px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Termos de Uso</h2>
+            <div class="bg-white p-10 rounded-xl shadow-lg max-w-4xl mx-auto">
+                <p class="mb-6 text-gray-700 leading-relaxed">Bem-vindo(a ) à DR Manutenção Residencial LTDA. Ao acessar e utilizar nosso website, você concorda em cumprir e estar vinculado(a) aos seguintes termos e condições de uso.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">1. Serviços Oferecidos</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">DR Manutenção Residencial LTDA oferece serviços profissionais de manutenção, reparo e reforma residencial. Todos os serviços são realizados por profissionais qualificados.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">2. Orçamentos e Contratação</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">Os orçamentos são fornecidos gratuitamente. A contratação dos serviços é confirmada mediante acordo entre as partes. O cliente tem direito de aceitar ou recusar o orçamento.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">3. Prazos</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">Os prazos de execução serão informados no orçamento. Nos comprometemos em cumprir os prazos acordados, ressalvadas situações imprevistas.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">4. Garantia</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">Oferecemos garantia nos serviços prestados conforme acordado. Em caso de defeito, entre em contato para resolução.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">5. Responsabilidades</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">O cliente é responsável por fornecer acesso seguro ao local de trabalho. DR Manutenção não se responsabiliza por danos a objetos não relacionados ao serviço contratado.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">6. Pagamento</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">As formas de pagamento serão acordadas previamente. O pagamento deve ser realizado conforme combinado.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">7. Lei Aplicável</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">Estes Termos de Uso serão regidos de acordo com as leis da República Federativa do Brasil.</p>
+
+                <p class="mt-10 text-gray-600">Para dúvidas, entre em contato conosco.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- PRIVACY POLICY SECTION -->
+    <div id="privacy-section" class="hidden-section">
+        <section class="container mx-auto py-16 px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Política de Privacidade</h2>
+            <div class="bg-white p-10 rounded-xl shadow-lg max-w-4xl mx-auto">
+                <p class="mb-6 text-gray-700 leading-relaxed">DR Manutenção Residencial LTDA está comprometida em proteger sua privacidade. Esta Política de Privacidade descreve como coletamos, usamos e protegemos suas informações pessoais.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">1. Coleta de Informações</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">Coletamos informações que você fornece voluntariamente, como nome, telefone, email e endereço para prestação de serviços.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">2. Uso das Informações</h3>
+                <p class="mb-4 text-gray-700 leading-relaxed">As informações são utilizadas para:</p>
+                <ul class="list-disc list-inside ml-4 mb-6 text-gray-700">
+                    <li>Fornecer serviços de manutenção residencial</li>
+                    <li>Responder suas dúvidas</li>
+                    <li>Melhorar nossos serviços</li>
+                    <li>Cumprir obrigações legais</li>
+                </ul>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">3. Compartilhamento de Informações</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">Não compartilhamos suas informações com terceiros sem seu consentimento, exceto quando exigido por lei.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">4. Segurança</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">Empregamos medidas de segurança razoáveis para proteger suas informações pessoais.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">5. Seus Direitos</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">Você tem direito de acessar, corrigir ou solicitar exclusão de suas informações. Entre em contato conosco.</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">6. Conformidade LGPD</h3>
+                <p class="mb-6 text-gray-700 leading-relaxed">DR Manutenção Residencial LTDA está em conformidade com a Lei Geral de Proteção de Dados (LGPD).</p>
+
+                <h3 class="text-2xl font-semibold mt-8 mb-4 text-yellow-600">7. Contato</h3>
+                <p class="mb-4 text-gray-700 leading-relaxed">Para dúvidas sobre privacidade:</p>
+                <p class="text-gray-700 font-semibold">DR Manutenção Residencial LTDA</p>
+                <p class="text-gray-700">Email: contato@drmanutencao.com.br</p>
+                <p class="text-gray-700">Telefone: (48) 3000-0000</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-gradient text-white p-8">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">DR Manutenção Residencial</h4>
+                    <p class="opacity-90">Serviços profissionais de manutenção residencial com qualidade e confiabilidade.</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Contato</h4>
+                    <p class="opacity-90">Email: contato@drmanutencao.com.br</p>
+                    <p class="opacity-90">Telefone: (48) 3000-0000</p>
+                    <p class="opacity-90">WhatsApp: (48) 99999-9999</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Localização</h4>
+                    <p class="opacity-90">Florianópolis, SC</p>
+                    <p class="opacity-90">Atendimento 24/7</p>
+                </div>
+            </div>
+            <hr class="border-white border-opacity-20 my-6">
+            <p class="text-center opacity-80">&copy; 2026 DR Manutenção Residencial LTDA. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.hidden-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            const activeSection = document.getElementById(sectionId + '-section');
+            if (activeSection) {
+                activeSection.classList.add('active');
+            }
+
+            window.scrollTo(0, 0);
+        }
+
+        window.addEventListener('load', function() {
+            showSection('home');
+        });
+    </script>
+
+</body>
+</html>
